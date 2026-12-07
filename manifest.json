@@ -2,7 +2,7 @@
   "name": "ヒョウカナビ｜学習指導要領にそった観点別評価",
   "short_name": "ヒョウカナビ",
   "description": "学習指導要領の内容のまとまりごとの評価規準で、観点別評価の計画・入力・集計ができます。データは端末の中だけ。",
-  "id": "./",
+  "id": "/hyoka-navi/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
