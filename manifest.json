@@ -1,0 +1,17 @@
+{
+  "name": "ヒョウカナビ｜学習指導要領にそった観点別評価",
+  "short_name": "ヒョウカナビ",
+  "description": "小学校・中学校の学習指導要領の内容のまとまりごとの評価規準で、観点別評価の計画・入力・集計ができます。データは端末の中だけ。",
+  "id": "/hyoka-navi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5fb",
+  "theme_color": "#4f6bed",
+  "lang": "ja",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
